@@ -16,7 +16,8 @@ const db = firebase.firestore();
 
 // --- Admin permitido ---
 const adminEmails = ["moisespare009@gmail.com",
-  "juandiegoaimar7932@gmail.com"];
+  "juandiegoaimar7932@gmail.com",
+                    "wyllv31@gmail.com"];
 
 // --- Verificar sesión ---
 auth.onAuthStateChanged(user => {
@@ -134,3 +135,4 @@ function deleteApproved(id) {
     .then(() => alert("🗑 Publicación eliminada"))
     .catch(err => console.error(err));
 }
+
