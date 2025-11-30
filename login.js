@@ -17,7 +17,8 @@ const auth = firebase.auth();
 
 const adminEmails = [
   "moisespare009@gmail.com",
-  "juandiegoaimar7932@gmail.com"   
+  "juandiegoaimar7932@gmail.com",
+  "wyllv31@gmail.com"
 ];
 
 
@@ -154,3 +155,4 @@ auth.onAuthStateChanged(user => {
 
 
 switchTab('login');
+
